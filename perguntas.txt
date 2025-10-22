@@ -1,0 +1,33 @@
+NIVEL: 1
+PERGUNTA: Qual e a capital do Brasil?
+DICA: Foi uma cidade planejada e inaugurada em 1960.
+RESPOSTA: 2
+ALT: Rio de Janeiro
+ALT: Sao Paulo
+ALT: Brasilia
+ALT: Salvador
+%%
+NIVEL: 1
+PERGUNTA: Qual e o resultado de 5 * 5?
+DICA: E o mesmo que 5 + 5 + 5 + 5 + 5.
+RESPOSTA: 0
+ALT: 25
+ALT: 10
+ALT: 55
+%%
+NIVEL: 2
+PERGUNTA: Em que ano a linguagem C foi criada?
+DICA: Foi desenvolvida nos laboratorios Bell Labs no inicio da decada de 70.
+RESPOSTA: 1
+ALT: 1985
+ALT: 1972
+ALT: 1995
+ALT: 1969
+%%
+NIVEL: 3
+PERGUNTA: O que significa 'sizeof' em C?
+DICA: E usado frequentemente com malloc().
+RESPOSTA: 1
+ALT: Uma funcao para definir o tamanho de um array.
+ALT: Um operador que retorna o tamanho (em bytes) de um tipo de dado ou variavel.
+%%
